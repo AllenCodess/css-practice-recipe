@@ -1,0 +1,88 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Lato", sans-serif;
+    background-color: lightblue;
+}
+
+.recipe-container {
+    background-color: white;
+    width: 735px;
+    margin: 5rem auto;
+    border-radius: 10px;
+
+}
+
+.img-container {
+    text-align: center;
+    
+}
+
+.recipe-image {
+    width: 655px;
+    margin: 1rem 0rem;
+    border-radius: 10px;
+
+}
+
+.recipe-text-container {
+    padding: 1.5rem 2.5rem;
+}
+
+h1, h2, h3 {
+    color: midnightblue;
+    font-weight: 700;
+}
+
+.headerOne {
+    font-weight: 700;
+    padding-bottom: 1rem;
+}
+
+.prepheading {
+    padding-bottom: 1rem;
+}
+
+.preparation-content-container {
+    background-color: #d4f1f4;
+    padding: 2rem;
+    border-radius: 4px;
+    margin-top: 2rem;
+   
+}
+
+.list-item, .ingredient-item {
+    padding: .5rem;
+}
+
+.lighttext {
+    line-height: 1.6;
+}
+
+.darktext {
+    font-weight: 700;
+}
+
+.ingredient-header {
+    padding: 1rem;
+}
+
+.ingredient-item {
+    font-weight: 700;
+}
+
+.divider {
+    background-color: black;
+    height: 1px;
+    width: 90%;
+    margin: 1rem auto;
+}
+
+footer {
+    text-align: center;
+    margin: 2rem 0;
+}
