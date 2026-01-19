@@ -55,6 +55,10 @@ h1, h2, h3 {
    
 }
 
+.list-item {
+    line-height: 1.6rem;
+}
+
 .list-item, .ingredient-item {
     padding: .5rem;
 }
@@ -85,4 +89,18 @@ h1, h2, h3 {
 footer {
     text-align: center;
     margin: 2rem 0;
+}
+
+/* Media Queries */
+@media screen and (max-width:800px) {
+  .recipe-container {
+    width: 90%;
+
+}
+.recipe-image {
+    width: 90%;
+}
+h1,h2 {
+    width: 90%;
+}
 }
